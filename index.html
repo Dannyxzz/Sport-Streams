@@ -1,0 +1,56 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Live Sports Streams</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <div class="container">
+        <header>
+            <h1>Sport Streams</h1>
+            <p class="subtitle">Matches starting within 24 hours or currently live</p>
+        </header>
+
+        <div class="search-container">
+            <input type="text" id="searchInput" placeholder="🔍 Search for a game..." />
+        </div>
+
+        <div class="sport-tabs">
+            <button class="sport-tab active" data-sport="all">All Sports</button>
+            <button class="sport-tab" data-sport="football">⚽ Football</button>
+            <button class="sport-tab" data-sport="basketball">🏀 Basketball</button>
+            <button class="sport-tab" data-sport="tennis">🎾 Tennis</button>
+            <button class="sport-tab" data-sport="hockey">🏒 Hockey</button>
+            <button class="sport-tab" data-sport="baseball">⚾ Baseball</button>
+            <button class="sport-tab" data-sport="mma">🥊 MMA</button>
+            <button class="sport-tab" data-sport="boxing">🥊 Boxing</button>
+            <button class="sport-tab" data-sport="american-football">🏈 American Football</button>
+            <button class="sport-tab" data-sport="golf">⛳ Golf</button>
+            <button class="sport-tab" data-sport="rugby">🏉 Rugby</button>
+            <button class="sport-tab" data-sport="darts">🎯 Darts</button>
+        </div>
+
+        <div class="status" id="status">
+            <div class="loader"></div>
+            <p>Loading matches...</p>
+        </div>
+
+        <div class="matches-grid" id="matchesGrid"></div>
+    </div>
+
+    <div class="modal" id="streamModal">
+        <div class="modal-content">
+            <div class="modal-header">
+                <h2 class="modal-title" id="modalTitle"></h2>
+                <p id="modalTime"></p>
+            </div>
+            <div class="stream-list" id="streamList"></div>
+            <button class="close-modal" onclick="closeModal()">Close</button>
+        </div>
+    </div>
+
+    <script src="script.js"></script>
+</body>
+</html>
